@@ -1,0 +1,34 @@
+#EXTM3U
+
+#EXTINF:0,AZTV
+http://flussonic.izone.az:80/aztv/index.m3u8
+#EXTINF:0,İctimai TV
+http://erlyvideo.izone.az:80/ictimaitv/mono.m3u8
+#EXTINF:0,Space TV
+http://str.yodacdn.net/space/index.m3u8
+#EXTINF:0,Xəzər TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
+#EXTINF:0,ATV 1 TV 
+http://flussonic.izone.az:80/azadazerbaycan/index.m3u8
+#EXTINF:0,ATV 2 TV 
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:0,ARB TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+#EXTINF:0,ARB Kəpəz TV
+http://85.132.78.122:8050/dashjs/stream/index.mpd
+#EXTINF:0,ARB 24 TV
+http://82.22.174.149/iptv_proxy/stream.php?stream=2188%2Findex.m3u8
+#EXTINF:0,ARB Günəş TV
+http://82.22.174.149/iptv_proxy/stream.php?stream=2189%2Findex.m3u8
+#EXTINF:0,Kanal S TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/kanal-s.m3u8
+#EXTINF:0,İdman TV
+http://erlyvideo.izone.az:80/idmanaz/mono.m3u8
+#EXTINF:0,CBC TV
+http://flussonic.izone.az:80/cbc/index.m3u8
+#EXTINF:0,CBC Sport
+http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
+#EXTINF:0,Sport TV 1
+https://izle-izletyir-dunya-qoca-insalar-yasli.baba-zirvede-az-biz-ismayil-baba.workers.dev/live/1374.ts
+#EXTINF:0,Sport TV 2
+http://82.22.174.149/iptv_proxy/stream.php?stream=31926%2Findex.m3u8
